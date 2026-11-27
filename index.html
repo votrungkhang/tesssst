@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Giao diện web cơ bản, gọn gàng và dễ tùy chỉnh.">
+  <title>Trang chủ</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #172033;
+      background: #f7f8fc;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e8ebf2;
+    }
+
+    .navbar {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo {
+      font-size: 1.2rem;
+      font-weight: 750;
+      letter-spacing: -0.04em;
+      color: #4f46e5;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      color: #5b6475;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: #4f46e5;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 18px;
+      border: 0;
+      border-radius: 10px;
+      background: #4f46e5;
+      color: #fff;
+      font: inherit;
+      font-weight: 650;
+      cursor: pointer;
+      transition: background 160ms ease, transform 160ms ease;
+    }
+
+    .button:hover {
+      background: #4338ca;
+      transform: translateY(-1px);
+    }
+
+    .hero {
+      padding: 88px 0 72px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin: 0 0 18px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: #eeedff;
+      color: #4f46e5;
+      font-size: 0.85rem;
+      font-weight: 650;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: clamp(2.4rem, 6vw, 4.2rem);
+      line-height: 1.08;
+      letter-spacing: -0.055em;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 20px auto 28px;
+      color: #667085;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    .features {
+      padding: 28px 0 88px;
+    }
+
+    .section-heading {
+      margin: 0 0 28px;
+      text-align: center;
+      font-size: 1.8rem;
+      letter-spacing: -0.035em;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      padding: 26px;
+      border: 1px solid #e8ebf2;
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 8px 24px rgb(23 32 51 / 4%);
+    }
+
+    .card-icon {
+      display: grid;
+      width: 44px;
+      height: 44px;
+      place-items: center;
+      border-radius: 12px;
+      background: #eeedff;
+      color: #4f46e5;
+      font-size: 1.25rem;
+    }
+
+    .card h3 {
+      margin: 18px 0 8px;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: #667085;
+      line-height: 1.65;
+    }
+
+    footer {
+      padding: 24px 0;
+      border-top: 1px solid #e8ebf2;
+      color: #667085;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 700px) {
+      .navbar {
+        min-height: 64px;
+      }
+
+      nav {
+        gap: 16px;
+        font-size: 0.88rem;
+      }
+
+      nav a:nth-child(2),
+      nav a:nth-child(3) {
+        display: none;
+      }
+
+      .hero {
+        padding: 68px 0 52px;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a class="logo" href="#" aria-label="Trang chủ">Giao diện</a>
+      <nav aria-label="Điều hướng chính">
+        <a href="#trang-chu">Trang chủ</a>
+        <a href="#tinh-nang">Tính năng</a>
+        <a href="#gioi-thieu">Giới thiệu</a>
+      </nav>
+      <a class="button" href="#tinh-nang">Bắt đầu</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="trang-chu">
+      <span class="eyebrow">Mẫu giao diện cơ bản</span>
+      <h1>Bắt đầu ý tưởng của bạn tại đây</h1>
+      <p>
+        Một trang web đơn giản, hiện đại và dễ tùy chỉnh để bạn xây dựng
+        dự án của riêng mình.
+      </p>
+      <a class="button" href="#tinh-nang">Khám phá thêm</a>
+    </section>
+
+    <section class="features container" id="tinh-nang">
+      <h2 class="section-heading">Những điểm nổi bật</h2>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✦</div>
+          <h3>Thiết kế gọn gàng</h3>
+          <p>Bố cục rõ ràng giúp nội dung dễ đọc và tạo ấn tượng ngay từ đầu.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">↗</div>
+          <h3>Dễ tùy chỉnh</h3>
+          <p>Chỉnh sửa trực tiếp HTML và CSS để phù hợp với mục tiêu của bạn.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◎</div>
+          <h3>Tương thích di động</h3>
+          <p>Giao diện tự điều chỉnh để hiển thị đẹp trên màn hình nhỏ.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="gioi-thieu">
+    <div class="container">© 2026 Giao diện. Được tạo để bạn bắt đầu dễ dàng.</div>
+  </footer>
+</body>
+</html>
